@@ -1,0 +1,16 @@
+{
+  "name": "hireflowfinder",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "client"
+  ],
+  "scripts": {
+    "install-all": "npm install",
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace client\"",
+    "start": "npm --workspace backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
